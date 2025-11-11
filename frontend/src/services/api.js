@@ -4,7 +4,7 @@ import axios from "axios";
 const API_BASE_URL =
   window.location.hostname === "localhost"
     ? process.env.REACT_APP_API_BASE_URL_LOCAL || "http://localhost:5000/api"
-    : process.env.REACT_APP_API_BASE_URL_PROD || "https://edulist-backend.onrender.com/api";
+    : process.env.REACT_APP_API_BASE_URL_PROD || "https://edulist-platform-backend.onrender.com/api";
 
 // ✅ Create axios instance
 const api = axios.create({
